@@ -1,0 +1,14 @@
+[project]
+name = "pixelconstrainedscaler"
+description = "Smart upscaling with pixel-budget awareness while preserving native aspect ratios. Ideal for Image to Image (I2I) and Image to Video (I2V) workflows!"
+version = "1.0.0"
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/neonr-0/ComfyUI-PixelConstrainedScaler.git"
+#  Used by Comfy Registry https://comfyregistry.org
+
+[tool.comfy]
+PublisherId = "neonr0"
+DisplayName = "ComfyUI-PixelConstrainedScaler"
+Icon = ""
